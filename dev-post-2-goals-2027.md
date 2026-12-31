@@ -44,4 +44,6 @@ Stop doing: using game volume as a substitute for training. Thirty minutes of ta
 
 Failure admission point: if rapid has not moved above the 1682 best by June 30 2027 despite logged training, the method changes to coached review of my own losses, not more random games.
 
+The 2026 evidence behind these goals is live at [https://deleted-scenes-2026.vercel.app](https://deleted-scenes-2026.vercel.app). This post is what that evidence changed.
+
 Public check-in: I will publish a check-in on June 30 2027 against all three numbers, including the ones I missed. Especially those.

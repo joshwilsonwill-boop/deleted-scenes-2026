@@ -22,13 +22,12 @@ You can cut my year yourself. Toggle clips in or out and the counter tells you h
 
 ## Demo
 
-PLACEHOLDER deployed link, to add after approval and deploy.
+Live archive: [https://deleted-scenes-2026.vercel.app](https://deleted-scenes-2026.vercel.app)
 PLACEHOLDER GIF of the Restore deleted scenes moment.
-PLACEHOLDER screenshots desktop and mobile.
 
 ## Code
 
-PLACEHOLDER public repository link, to add after approval and push.
+Public repository: [https://github.com/joshwilsonwill-boop/deleted-scenes-2026](https://github.com/joshwilsonwill-boop/deleted-scenes-2026)
 
 ## How I Built It
 
@@ -49,3 +48,5 @@ Best Use of Google AI. Gemini, model gemini-3.8-flash, is the rival editor. It r
 Gemini also faces my voice. PLACEHOLDER English, Pidgin and Igbo narration transcripts beside my corrections, after I record them. No AI voice will be passed off as mine.
 
 What stays in next year's cut is the subject of my goals post. This archive is the evidence. That post is what the evidence changed.
+
+<!-- PLACEHOLDER consent gates: confirm co-founder, client, and DSN team consent, and Joshua exact approval for sensitive clips, before publishing. -->

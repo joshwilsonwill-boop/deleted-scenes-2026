@@ -1,6 +1,6 @@
 # DELETED SCENES, React build
 
-Joshua Wilson 2026 archive for the DEV New Year Challenge, Build Your 2026 Archive prompt, Best Use of Google AI. Review gated, local only. Nothing published, pushed, or deployed.
+Joshua Wilson 2026 archive for the DEV New Year Challenge, Build Your 2026 Archive prompt, Best Use of Google AI. Live at https://deleted-scenes-2026.vercel.app. Code at https://github.com/joshwilsonwill-boop/deleted-scenes-2026. DEV posts are drafted, not published yet.
 
 Stack: Vite, React 19, TypeScript, Tailwind CSS 4, Vercel serverless `api/recut.js` for the Gemini rival editor. Vite over Next.js because this is a single page archive with one API route, no SSR need, and January time is tight with Dubai Jan 4 and DSN Jan 15. The vanilla build in `../deleted-scenes/` stays as fallback.
 
